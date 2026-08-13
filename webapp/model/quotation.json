@@ -1,0 +1,277 @@
+{
+  "site": {
+    "siteCode": "BE000060",
+    "siteName": "J&J FM PC"
+  },
+
+  "ui": {
+    "customerExpanded": false,
+    "serviceExpanded": false,
+    "attachmentExpanded": false
+  },
+
+  "customerInfo": {
+    "soldTo": "1",
+    "billTo": "1",
+    "email": "1",
+    "contract": "BE1",
+    "shipTo": "1"
+  },
+
+  "soldToList": [
+    {
+      "key": "1",
+      "text": "2000012345 - Johnson & Johnson Innovation"
+    },
+    {
+      "key": "2",
+      "text": "2000012346 - Johnson & Johnson MedTech"
+    },
+    {
+      "key": "3",
+      "text": "2000012347 - Johnson & Johnson Innovative Medicine"
+    },
+    {
+      "key": "4",
+      "text": "2000012348 - Johnson & Johnson Vision Care"
+    },
+    {
+      "key": "5",
+      "text": "2000012349 - Johnson & Johnson Consumer Health"
+    },
+    {
+      "key": "6",
+      "text": "2000012350 - Johnson & Johnson Belgium"
+    },
+    {
+      "key": "7",
+      "text": "2000012351 - Johnson & Johnson Brussels"
+    },
+    {
+      "key": "8",
+      "text": "2000012352 - Johnson & Johnson Antwerp"
+    }
+  ],
+
+  "billToList": [
+    {
+      "key": "1",
+      "text": "2000012345 - Johnson & Johnson Innovation"
+    },
+    {
+      "key": "2",
+      "text": "2000012346 - Johnson & Johnson MedTech"
+    },
+    {
+      "key": "3",
+      "text": "2000012347 - Johnson & Johnson Innovative Medicine"
+    },
+    {
+      "key": "4",
+      "text": "2000012348 - Johnson & Johnson Vision Care"
+    },
+    {
+      "key": "5",
+      "text": "2000012349 - Johnson & Johnson Consumer Health"
+    }
+  ],
+
+  "emailList": [
+    {
+      "key": "1",
+      "text": "firstname.lastname@company.com"
+    },
+    {
+      "key": "2",
+      "text": "john.smith@company.com"
+    },
+    {
+      "key": "3",
+      "text": "mary.jones@company.com"
+    },
+    {
+      "key": "4",
+      "text": "support@company.com"
+    },
+    {
+      "key": "5",
+      "text": "sales@company.com"
+    },
+    {
+      "key": "6",
+      "text": "helpdesk@company.com"
+    },
+    {
+      "key": "7",
+      "text": "contact@company.com"
+    }
+  ],
+
+  "contractList": [
+    {
+      "key": "BE1",
+      "text": "BE.C000001"
+    },
+    {
+      "key": "BE2",
+      "text": "BE.C000002"
+    },
+    {
+      "key": "BE3",
+      "text": "BE.C000003"
+    },
+    {
+      "key": "BE4",
+      "text": "BE.C000004"
+    },
+    {
+      "key": "BE5",
+      "text": "BE.C000005"
+    },
+    {
+      "key": "BE6",
+      "text": "BE.C000006"
+    }
+  ],
+
+  "shipToList": [
+    {
+      "key": "1",
+      "text": "2000012345 - Johnson & Johnson Innovative Medicine"
+    },
+    {
+      "key": "2",
+      "text": "2000012346 - Johnson & Johnson MedTech"
+    },
+    {
+      "key": "3",
+      "text": "2000012347 - Johnson & Johnson Belgium"
+    },
+    {
+      "key": "4",
+      "text": "2000012348 - Johnson & Johnson Antwerp"
+    },
+    {
+      "key": "5",
+      "text": "2000012349 - Johnson & Johnson Brussels"
+    },
+    {
+      "key": "6",
+      "text": "2000012350 - Johnson & Johnson Ghent"
+    }
+  ],
+
+  "soldToAddress": {
+    "line1": "Turnhoutseweg 30",
+    "line2": "2340 Beerse",
+    "line3": "Belgium"
+  },
+
+  "billToAddress": {
+    "line1": "Turnhoutseweg 30",
+    "line2": "2340 Beerse",
+    "line3": "Belgium"
+  },
+
+  "serviceDetails": {
+    "serviceDateFrom": "2026-04-19",
+    "serviceDateTo": "2026-04-19",
+    "eventName": "Security Event",
+    "customerPo": "2000012345",
+    "currency": "EUR",
+    "approver": "John Smith",
+    "customerName": "Johnson & Johnson",
+    "buyerReference": "BR-001"
+  },
+
+  "currencyList": [
+    {
+      "key": "EUR",
+      "text": "EUR"
+    },
+    {
+      "key": "USD",
+      "text": "USD"
+    },
+    {
+      "key": "GBP",
+      "text": "GBP"
+    },
+    {
+      "key": "INR",
+      "text": "INR"
+    },
+    {
+      "key": "AED",
+      "text": "AED"
+    },
+    {
+      "key": "CHF",
+      "text": "CHF"
+    },
+    {
+      "key": "CAD",
+      "text": "CAD"
+    }
+  ],
+
+  "attachments": [
+    {
+      "selected": true,
+      "fileName": "Long attached file name.ext"
+    },
+    {
+      "selected": false,
+      "fileName": "Short att. F. name.ext"
+    },
+    {
+      "selected": true,
+      "fileName": "Customer Approval.ext"
+    }
+  ],
+
+  "items": [
+    {
+      "wbs": "BE.C000001",
+      "name": "School A",
+      "article": "Security",
+      "quantity": "34",
+      "unitPrice": "0.70",
+      "currency": "EUR",
+      "netTotal": "122.82",
+      "vat": "3",
+      "gross": "130.87",
+      "description": "School A"
+    },
+    {
+      "wbs": "BE.C000002",
+      "name": "School B",
+      "article": "Cleaning",
+      "quantity": "25",
+      "unitPrice": "1.50",
+      "currency": "EUR",
+      "netTotal": "150.00",
+      "vat": "3",
+      "gross": "154.50",
+      "description": "School B"
+    },
+    {
+      "wbs": "BE.C000003",
+      "name": "School C",
+      "article": "Maintenance",
+      "quantity": "12",
+      "unitPrice": "5.00",
+      "currency": "EUR",
+      "netTotal": "60.00",
+      "vat": "3",
+      "gross": "61.80",
+      "description": "School C"
+    }
+  ],
+
+  "totals": {
+    "totalNet": "332.82",
+    "vat": "3",
+    "totalGross": "347.17"
+  }
+}
